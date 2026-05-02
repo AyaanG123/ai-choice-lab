@@ -1,0 +1,16 @@
+Red Blue Classifier Assignment Notes
+
+Goal:
+The goal of this project is to build a simple AI model using PyTorch that can look at an image and predict whether the image is mostly red or mostly blue.
+
+How the folders work:
+The dataset folder has two class folders: 0_red and 1_blue. PyTorch's ImageFolder reads these folders and assigns labels based on folder names. Because the red folder starts with 0 and the blue folder starts with 1, the model learns that red is label 0 and blue is label 1.
+
+Training:
+The training script loads the images, resizes them to 64 by 64 pixels, and converts them into tensors. Then the images are passed through a simple convolutional neural network. The model compares its predictions with the correct labels and adjusts itself during each epoch to improve.
+
+Testing:
+The testing script rebuilds the same model, loads the saved model file, opens a test image, and predicts whether it is red or blue.
+
+Final Result:
+After training, the model should correctly classify the sample test images as RED or BLUE.
